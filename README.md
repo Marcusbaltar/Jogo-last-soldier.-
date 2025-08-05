@@ -1,6 +1,6 @@
 Last Soldier
 🎮 Sobre o Jogo
-Last Soldier é um jogo de tiro 2D top-down desenvolvido como projeto acadêmico para a disciplina de [Nome da Disciplina] na [Nome da Sua Faculdade]. Nele, o jogador assume o papel do último soldado de uma unidade de elite, sobrevivendo a hordas implacáveis de zumbis. O objetivo é testar suas habilidades estratégicas e de sobrevivência contra um sistema de waves progressivo.
+Last Soldier é um jogo de tiro 2D top-down desenvolvido como projeto acadêmico para a disciplina de programação de jogos digitais na UVA. Nele, o jogador assume o papel do último soldado de uma unidade de elite, sobrevivendo a hordas implacáveis de zumbis. O objetivo é testar suas habilidades estratégicas e de sobrevivência contra um sistema de waves progressivo.
 
 🚀 Funcionalidades Principais
 Sistema de Waves Dinâmico: Enfrente ondas de zumbis que se tornam mais numerosas e agressivas a cada rodada.
