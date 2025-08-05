@@ -2,19 +2,21 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Inimigo
+  - PlayerSpawnPoint
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - LimiteCamera
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
+  - ProjetilInimigo
+  - Player
+  - Inimigo
+  - ProjetilJogador
   - 
   - 
   - 
@@ -41,3 +43,17 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Cenario
+    uniqueID: 944397073
+    locked: 0
+  - name: Personagens
+    uniqueID: 2104019959
+    locked: 0
+  - name: ProjetilInimigo
+    uniqueID: 1822372565
+    locked: 0
+  - name: Projeteis
+    uniqueID: 1077509023
+    locked: 0
+  m_RenderingLayers:
+  - Default

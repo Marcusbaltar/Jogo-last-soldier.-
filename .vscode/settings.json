@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Jogogo.sln"
+    "dotnet.defaultSolution": "projeto jogo Last Soldier.sln"
 }
